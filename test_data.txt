@@ -1,0 +1,8 @@
+print("\n=== Тестирование обработки набора объектов из файла ===")
+try:
+	objects_from_file = parse_objects_from_file('test_data.txt')
+	print(f"Из файла получено объектов: {len(objects_from_file)}")
+	for obj in objects_from_file:
+		print(f"  {obj}")
+except ValueError as e:
+	print(e)
